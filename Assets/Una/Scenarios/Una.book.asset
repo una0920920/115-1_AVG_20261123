@@ -36,35 +36,65 @@ MonoBehaviour:
     - rowIndex: 1
       debugIndex: 1
       strings:
-      - 
-      - 
-      - 
-      - 
-      - 
-      - 
-      - 
-      - 
-      - "\u6211\u60F3\u8981\u62FF\u5230\u5B78\u5206"
+      - Bg
+      - "\u6559\u5BA4"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 2
       debugIndex: 2
       strings:
+      - Character
+      - "\u5973\u540C\u5B78_1"
       - 
       - 
       - 
       - 
       - 
       - 
-      - 
-      - 
-      - "\u6211\u9084\u60F3\u8981\u5FEB\u9EDE\u7562\u696D"
+      - "\u4ECA\u5929\u8981\u53BB\u54EA\u88E1\u901B\u901B\uFF1F"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 3
       debugIndex: 3
+      strings:
+      - Character
+      - "\u5973\u540C\u5B78_2"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u5148\u53BB\u5496\u5561\u5EF3\u5750\u4E00\u4E0B\uFF1F"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 4
+      debugIndex: 4
+      strings:
+      - Character
+      - "\u5973\u540C\u5B78_1"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u597D\u554A"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 5
+      debugIndex: 7
+      strings:
+      - BgOff
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 6
+      debugIndex: 24
       strings:
       - EndScenario
       isEmpty: 0
@@ -72,7 +102,7 @@ MonoBehaviour:
       debugInfo: 
     name: Assets/Una/Scenarios/Una.xls:Start
     type: 1
-    textLength: 92
+    textLength: 148
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 4ba9a2508c0c4bf4dbb2bdff062eb230, type: 3}
     entityIndexTbl: 
@@ -106,9 +136,41 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - "\u5973\u540C\u5B78_1"
+      - "\u5973\u540C\u5B78"
+      - "\u6012"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u534A\u8EAB_\u5973"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 2
+      debugIndex: 2
+      strings:
+      - "\u5973\u540C\u5B78_2"
+      - "\u5973\u540C\u5B782"
+      - "\u958B\u5FC3"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u534A\u8EAB_\u59732"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/Una/Scenarios/Una.xls:Character
     type: 1
-    textLength: 166
+    textLength: 195
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 4ba9a2508c0c4bf4dbb2bdff062eb230, type: 3}
   - rows:
@@ -134,9 +196,39 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - "\u6559\u5BA4"
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u6559\u5BA4.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 2
+      debugIndex: 2
+      strings:
+      - "\u9AD4\u80B2\u9928"
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u9AD4\u80B2\u9928.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/Una/Scenarios/Una.xls:Texture
     type: 1
-    textLength: 112
+    textLength: 134
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 4ba9a2508c0c4bf4dbb2bdff062eb230, type: 3}
   - rows:
@@ -478,35 +570,173 @@ MonoBehaviour:
     - rowIndex: 1
       debugIndex: 1
       strings:
-      - 
-      - 
-      - 
-      - 
-      - 
-      - 
-      - 
-      - 
-      - "\u6211\u60F3\u8981\u62FF\u5230\u5B78\u5206"
+      - Bg
+      - "\u6559\u5BA4"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 2
       debugIndex: 2
       strings:
+      - Character
+      - "\u5973\u540C\u5B78_1"
       - 
       - 
       - 
       - 
       - 
       - 
-      - 
-      - 
-      - "\u6211\u9084\u60F3\u8981\u5FEB\u9EDE\u7562\u696D"
+      - "\u4ECA\u5929\u8981\u53BB\u54EA\u88E1\u901B\u901B\uFF1F"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 3
       debugIndex: 3
+      strings:
+      - Character
+      - "\u5973\u540C\u5B78_2"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u5148\u53BB\u5496\u5561\u5EF3\u5750\u4E00\u4E0B\uFF1F"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 4
+      debugIndex: 4
+      strings:
+      - Character
+      - "\u5973\u540C\u5B78_1"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u597D\u554A"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 5
+      debugIndex: 5
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 6
+      debugIndex: 6
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 7
+      debugIndex: 7
+      strings:
+      - BgOff
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 8
+      debugIndex: 8
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 9
+      debugIndex: 9
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 10
+      debugIndex: 10
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 11
+      debugIndex: 11
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 12
+      debugIndex: 12
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 13
+      debugIndex: 13
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 14
+      debugIndex: 14
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 15
+      debugIndex: 15
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 16
+      debugIndex: 16
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 17
+      debugIndex: 17
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 18
+      debugIndex: 18
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 19
+      debugIndex: 19
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 20
+      debugIndex: 20
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 21
+      debugIndex: 21
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 22
+      debugIndex: 22
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 23
+      debugIndex: 23
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 24
+      debugIndex: 24
       strings:
       - EndScenario
       isEmpty: 0
@@ -514,6 +744,6 @@ MonoBehaviour:
       debugInfo: 
     name: Assets/Una/Scenarios/Una.xls:Start
     type: 1
-    textLength: 92
+    textLength: 148
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 4ba9a2508c0c4bf4dbb2bdff062eb230, type: 3}
