@@ -5592,9 +5592,9 @@ Camera:
   m_LensShift: {x: 0, y: 0}
   m_NormalizedViewPortRect:
     serializedVersion: 2
-    x: 0.00022798435
+    x: 0.09676232
     y: 0
-    width: 0.999544
+    width: 0.80647534
     height: 1
   near clip plane: 0.3
   far clip plane: 1000
@@ -8378,6 +8378,7 @@ GameObject:
   - component: {fileID: 456724014}
   - component: {fileID: 456724018}
   - component: {fileID: 456724019}
+  - component: {fileID: 456724020}
   m_Layer: 0
   m_Name: AdvEngine
   m_TagString: Untagged
@@ -8850,6 +8851,26 @@ MonoBehaviour:
   engine: {fileID: 456724002}
   targets:
   - {fileID: 1083959040}
+--- !u!114 &456724020
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 456724000}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 075ecbc762c50c14ca4d57bf3ad22f54, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  engine: {fileID: 456724002}
+  mask: 1
+  mainColor: {r: 1, g: 1, b: 1, a: 1}
+  subColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+  fadeTime: 0.2
+  noGrayoutCharacters: []
+  enableChangeOrder: 0
+  orderOffset: 100
 --- !u!1 &462686638
 GameObject:
   m_ObjectHideFlags: 0
@@ -28710,9 +28731,9 @@ Camera:
   m_LensShift: {x: 0, y: 0}
   m_NormalizedViewPortRect:
     serializedVersion: 2
-    x: 0.00022798435
+    x: 0.09676232
     y: 0
-    width: 0.999544
+    width: 0.80647534
     height: 1
   near clip plane: 0.3
   far clip plane: 1000

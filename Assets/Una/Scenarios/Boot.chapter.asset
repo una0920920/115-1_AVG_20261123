@@ -56,7 +56,15 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u534A\u8EAB_\u5973"
+      - "\u534A\u8EAB_\u767D\u9AEE\u5973"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u767D\u9AEE\u5973_\u5DEE\u5206"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -73,12 +81,20 @@ MonoBehaviour:
       - 
       - 
       - "\u534A\u8EAB_\u59732"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u59732_\u5DEE\u5206"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     name: Assets/Una/Scenarios/Una.xls:Character
     type: 1
-    textLength: 195
+    textLength: 218
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 4ba9a2508c0c4bf4dbb2bdff062eb230, type: 3}
   - rows:

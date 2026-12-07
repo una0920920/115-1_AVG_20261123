@@ -53,6 +53,8 @@ MonoBehaviour:
       - 
       - 
       - "\u4ECA\u5929\u8981\u53BB\u54EA\u88E1\u901B\u901B\uFF1F"
+      - 
+      - "\u767D\u9AEE\u597301"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -68,6 +70,8 @@ MonoBehaviour:
       - 
       - 
       - "\u5148\u53BB\u5496\u5561\u5EF3\u5750\u4E00\u4E0B\uFF1F"
+      - 
+      - "\u68D5\u9AEE\u597301"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -83,6 +87,8 @@ MonoBehaviour:
       - 
       - 
       - "\u597D\u554A"
+      - 
+      - "\u767D\u9AEE\u597302"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -102,7 +108,7 @@ MonoBehaviour:
       debugInfo: 
     name: Assets/Una/Scenarios/Una.xls:Start
     type: 1
-    textLength: 148
+    textLength: 163
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 4ba9a2508c0c4bf4dbb2bdff062eb230, type: 3}
     entityIndexTbl: 
@@ -148,7 +154,15 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u534A\u8EAB_\u5973"
+      - "\u534A\u8EAB_\u767D\u9AEE\u5973"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u767D\u9AEE\u5973_\u5DEE\u5206"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -165,12 +179,20 @@ MonoBehaviour:
       - 
       - 
       - "\u534A\u8EAB_\u59732"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u59732_\u5DEE\u5206"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     name: Assets/Una/Scenarios/Una.xls:Character
     type: 1
-    textLength: 195
+    textLength: 218
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 4ba9a2508c0c4bf4dbb2bdff062eb230, type: 3}
   - rows:
@@ -587,6 +609,8 @@ MonoBehaviour:
       - 
       - 
       - "\u4ECA\u5929\u8981\u53BB\u54EA\u88E1\u901B\u901B\uFF1F"
+      - 
+      - "\u767D\u9AEE\u597301"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -602,6 +626,8 @@ MonoBehaviour:
       - 
       - 
       - "\u5148\u53BB\u5496\u5561\u5EF3\u5750\u4E00\u4E0B\uFF1F"
+      - 
+      - "\u68D5\u9AEE\u597301"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -617,6 +643,8 @@ MonoBehaviour:
       - 
       - 
       - "\u597D\u554A"
+      - 
+      - "\u767D\u9AEE\u597302"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -744,6 +772,6 @@ MonoBehaviour:
       debugInfo: 
     name: Assets/Una/Scenarios/Una.xls:Start
     type: 1
-    textLength: 148
+    textLength: 163
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 4ba9a2508c0c4bf4dbb2bdff062eb230, type: 3}
