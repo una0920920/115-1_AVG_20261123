@@ -138,7 +138,7 @@ MonoBehaviour:
     - rowIndex: 2
       debugIndex: 2
       strings:
-      - "\u9AD4\u80B2\u9928"
+      - "\u5496\u5561\u5EF3"
       - Bg
       - 
       - 
@@ -146,13 +146,43 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u9AD4\u80B2\u9928.png"
+      - "\u5496\u5561\u5EF3.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 3
+      debugIndex: 3
+      strings:
+      - Event01
+      - Sprite
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Event/\u86CB\u7CD5"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 4
+      debugIndex: 4
+      strings:
+      - CG01
+      - Event
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - CG
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     name: Assets/Una/Scenarios/Una.xls:Texture
     type: 1
-    textLength: 134
+    textLength: 166
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 4ba9a2508c0c4bf4dbb2bdff062eb230, type: 3}
   - rows:
