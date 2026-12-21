@@ -122,6 +122,15 @@ MonoBehaviour:
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 9
+      debugIndex: 10
+      strings:
+      - Particle
+      - Particle System
+      - "\u6CE1\u6CE1"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 10
       debugIndex: 11
       strings:
       - Bg
@@ -129,7 +138,7 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 10
+    - rowIndex: 11
       debugIndex: 12
       strings:
       - 
@@ -144,7 +153,7 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 11
+    - rowIndex: 12
       debugIndex: 13
       strings:
       - Shake
@@ -157,7 +166,7 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 12
+    - rowIndex: 13
       debugIndex: 14
       strings:
       - Sprite
@@ -166,14 +175,14 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 13
+    - rowIndex: 14
       debugIndex: 15
       strings:
       - WaitInput
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 14
+    - rowIndex: 15
       debugIndex: 16
       strings:
       - SpriteOff
@@ -181,7 +190,7 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 15
+    - rowIndex: 16
       debugIndex: 17
       strings:
       - 
@@ -196,7 +205,16 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 16
+    - rowIndex: 17
+      debugIndex: 18
+      strings:
+      - ParticleOff
+      - Particle System
+      - StopEmitting
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 18
       debugIndex: 19
       strings:
       - Selection
@@ -211,7 +229,7 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 17
+    - rowIndex: 19
       debugIndex: 20
       strings:
       - Selection
@@ -226,14 +244,14 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 18
+    - rowIndex: 20
       debugIndex: 21
       strings:
       - '*StoryA'
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 19
+    - rowIndex: 21
       debugIndex: 22
       strings:
       - 
@@ -248,7 +266,7 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 20
+    - rowIndex: 22
       debugIndex: 23
       strings:
       - 
@@ -263,7 +281,7 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 21
+    - rowIndex: 23
       debugIndex: 24
       strings:
       - Jump
@@ -271,14 +289,14 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 22
+    - rowIndex: 24
       debugIndex: 25
       strings:
       - '*StoryB'
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 23
+    - rowIndex: 25
       debugIndex: 26
       strings:
       - 
@@ -293,7 +311,7 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 24
+    - rowIndex: 26
       debugIndex: 27
       strings:
       - 
@@ -308,7 +326,7 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 25
+    - rowIndex: 27
       debugIndex: 28
       strings:
       - 
@@ -323,7 +341,7 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 26
+    - rowIndex: 28
       debugIndex: 29
       strings:
       - Jump
@@ -331,21 +349,21 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 27
+    - rowIndex: 29
       debugIndex: 30
       strings:
       - '*StoryEnd'
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 28
+    - rowIndex: 30
       debugIndex: 31
       strings:
       - CharacterOff
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 29
+    - rowIndex: 31
       debugIndex: 32
       strings:
       - FadeOut
@@ -358,7 +376,7 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 30
+    - rowIndex: 32
       debugIndex: 33
       strings:
       - FadeIn
@@ -371,7 +389,7 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 31
+    - rowIndex: 33
       debugIndex: 36
       strings:
       - 
@@ -386,7 +404,7 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 32
+    - rowIndex: 34
       debugIndex: 37
       strings:
       - 
@@ -401,7 +419,7 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 33
+    - rowIndex: 35
       debugIndex: 39
       strings:
       - EndScenario
@@ -410,7 +428,7 @@ MonoBehaviour:
       debugInfo: 
     name: Assets/Una/Scenarios/Una.xls:Start
     type: 1
-    textLength: 561
+    textLength: 624
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 4ba9a2508c0c4bf4dbb2bdff062eb230, type: 3}
     entityIndexTbl: 
@@ -594,9 +612,17 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - "\u6CE1\u6CE1"
+      - Particle System
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/Una/Scenarios/Una.xls:Particle
     type: 1
-    textLength: 13
+    textLength: 30
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 4ba9a2508c0c4bf4dbb2bdff062eb230, type: 3}
   - rows:
@@ -1017,8 +1043,11 @@ MonoBehaviour:
       debugInfo: 
     - rowIndex: 10
       debugIndex: 10
-      strings: []
-      isEmpty: 1
+      strings:
+      - Particle
+      - Particle System
+      - "\u6CE1\u6CE1"
+      isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 11
@@ -1098,8 +1127,11 @@ MonoBehaviour:
       debugInfo: 
     - rowIndex: 18
       debugIndex: 18
-      strings: []
-      isEmpty: 1
+      strings:
+      - ParticleOff
+      - Particle System
+      - StopEmitting
+      isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 19
@@ -1334,6 +1366,6 @@ MonoBehaviour:
       debugInfo: 
     name: Assets/Una/Scenarios/Una.xls:Start
     type: 1
-    textLength: 561
+    textLength: 624
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 4ba9a2508c0c4bf4dbb2bdff062eb230, type: 3}
