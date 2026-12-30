@@ -287,6 +287,30 @@ MonoBehaviour:
     - rowIndex: 11
       debugIndex: 11
       strings:
+      - "\u6C5F\u79B9\u8861_\u7121\u8868\u60C5"
+      - "\u6C5F\u79B9\u8861"
+      - "\u7121\u8868\u60C5"
+      - 
+      - 
+      - 
+      - 
+      - .5
+      - 
+      - "\u6C5F\u79B9\u88615"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u6C5F\u79B9\u88615_\u5DEE\u5206"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 12
+      debugIndex: 12
+      strings:
       - "\u6559\u6388"
       - "\u6559\u6388"
       - 
@@ -308,8 +332,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 12
-      debugIndex: 12
+    - rowIndex: 13
+      debugIndex: 13
       strings:
       - "\u65C1\u767D"
       - "\u65C1\u767D"
@@ -318,7 +342,7 @@ MonoBehaviour:
       debugInfo: 
     name: Assets/Una/Scenarios/Una.xls:Character
     type: 1
-    textLength: 484
+    textLength: 515
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 4ba9a2508c0c4bf4dbb2bdff062eb230, type: 3}
   - rows:
@@ -533,45 +557,75 @@ MonoBehaviour:
       - 
       - 
       - 
+      - .5
       - 
-      - 
-      - "Event/\u86CB\u7CD5"
+      - "Event/\u5C0F\u6A58\u8C93"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 14
       debugIndex: 14
       strings:
-      - CG01
-      - Event
+      - Event02
+      - Sprite
       - 
       - 
       - 
       - 
+      - .5
       - 
-      - 
-      - CG01
+      - "Event/\u4FBF\u689D\u7D19"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 15
       debugIndex: 15
       strings:
-      - CG02
-      - Event
+      - Event03
+      - Sprite
       - 
       - 
       - 
       - 
+      - .5
       - 
-      - 
-      - CG02
+      - "Event/\u8CC7\u6599"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 16
       debugIndex: 16
       strings:
+      - CG01
+      - Event
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - CG01
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 17
+      debugIndex: 17
+      strings:
+      - CG02
+      - Event
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - CG02
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 18
+      debugIndex: 18
+      strings:
       - CG03
       - Event
       - 
@@ -584,8 +638,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 17
-      debugIndex: 17
+    - rowIndex: 19
+      debugIndex: 19
       strings:
       - CG04
       - Event
@@ -599,9 +653,39 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 20
+      debugIndex: 20
+      strings:
+      - CG05
+      - Event
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - CG05
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 21
+      debugIndex: 21
+      strings:
+      - CG06
+      - Event
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - CG06
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/Una/Scenarios/Una.xls:Texture
     type: 1
-    textLength: 387
+    textLength: 463
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 4ba9a2508c0c4bf4dbb2bdff062eb230, type: 3}
   - rows:
@@ -888,7 +972,7 @@ MonoBehaviour:
       - BGM4
       - BGM4
       - Bgm
-      - "BGM_4_\u665A\u4E0A\u7528.mp3"
+      - "BGM_4_\u65E5\u5E38\u7528.mp3"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -898,13 +982,53 @@ MonoBehaviour:
       - BGM5
       - BGM5
       - Bgm
+      - "BGM_5_\u65E5\u5E38\u7528.mp3"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 6
+      debugIndex: 6
+      strings:
+      - BGM6
+      - BGM6
+      - Bgm
+      - "BGM_6_\u665A\u4E0A\u7528.mp3"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 7
+      debugIndex: 7
+      strings:
+      - BGM7
+      - BGM7
+      - Bgm
+      - "BGM_7_\u665A\u4E0A\u7528.mp3"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 8
+      debugIndex: 8
+      strings:
+      - BGM8
+      - BGM8
+      - Bgm
+      - "BGM_5_\u665A\u4E0A\u7528.mp3"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 9
+      debugIndex: 9
+      strings:
+      - BGM9
+      - BGM9
+      - Bgm
       - "BGM_5_\u885D\u7A81\u7528.mp3"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     name: Assets/Una/Scenarios/Una.xls:Sound
     type: 1
-    textLength: 157
+    textLength: 253
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 4ba9a2508c0c4bf4dbb2bdff062eb230, type: 3}
   - rows:
