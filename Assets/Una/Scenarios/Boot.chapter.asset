@@ -191,6 +191,30 @@ MonoBehaviour:
     - rowIndex: 7
       debugIndex: 7
       strings:
+      - "\u6797\u85DD\u598D_\u62AC\u982D"
+      - "\u6797\u85DD\u598D"
+      - "\u62AC\u982D"
+      - 
+      - 
+      - 
+      - 
+      - .5
+      - 
+      - "\u6797\u85DD\u598D7"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u6797\u85DD\u598D7_\u5DEE\u5206"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 8
+      debugIndex: 8
+      strings:
       - "\u6C5F\u79B9\u8861_\u65E5\u5E38"
       - "\u6C5F\u79B9\u8861"
       - "\u5E73\u5E38"
@@ -212,8 +236,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 8
-      debugIndex: 8
+    - rowIndex: 9
+      debugIndex: 9
       strings:
       - "\u6C5F\u79B9\u8861_\u770B\u8CC7\u6599"
       - "\u6C5F\u79B9\u8861"
@@ -236,8 +260,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 9
-      debugIndex: 9
+    - rowIndex: 10
+      debugIndex: 10
       strings:
       - "\u6C5F\u79B9\u8861_\u4F4E\u982D\u7B11"
       - "\u6C5F\u79B9\u8861"
@@ -260,8 +284,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 10
-      debugIndex: 10
+    - rowIndex: 11
+      debugIndex: 11
       strings:
       - "\u6C5F\u79B9\u8861_\u76BA\u7709"
       - "\u6C5F\u79B9\u8861"
@@ -284,8 +308,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 11
-      debugIndex: 11
+    - rowIndex: 12
+      debugIndex: 12
       strings:
       - "\u6C5F\u79B9\u8861_\u7121\u8868\u60C5"
       - "\u6C5F\u79B9\u8861"
@@ -308,8 +332,32 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 12
-      debugIndex: 12
+    - rowIndex: 13
+      debugIndex: 13
+      strings:
+      - "\u6C5F\u79B9\u8861_\u5FAE\u7B11"
+      - "\u6C5F\u79B9\u8861"
+      - "\u5FAE\u7B11"
+      - 
+      - 
+      - 
+      - 
+      - .5
+      - 
+      - "\u6C5F\u79B9\u88616"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u6C5F\u79B9\u88616_\u5DEE\u5206"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 14
+      debugIndex: 14
       strings:
       - "\u6559\u6388"
       - "\u6559\u6388"
@@ -332,8 +380,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 13
-      debugIndex: 13
+    - rowIndex: 15
+      debugIndex: 15
       strings:
       - "\u65C1\u767D"
       - "\u65C1\u767D"
@@ -342,7 +390,7 @@ MonoBehaviour:
       debugInfo: 
     name: Assets/Una/Scenarios/Una.xls:Character
     type: 1
-    textLength: 515
+    textLength: 573
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 4ba9a2508c0c4bf4dbb2bdff062eb230, type: 3}
   - rows:
@@ -596,22 +644,22 @@ MonoBehaviour:
     - rowIndex: 16
       debugIndex: 16
       strings:
-      - CG01
-      - Event
+      - Event04
+      - Sprite
       - 
       - 
       - 
       - 
+      - .5
       - 
-      - 
-      - CG01
+      - "Event/\u5496\u5561"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 17
       debugIndex: 17
       strings:
-      - CG02
+      - CG01
       - Event
       - 
       - 
@@ -619,14 +667,14 @@ MonoBehaviour:
       - 
       - 
       - 
-      - CG02
+      - CG01
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 18
       debugIndex: 18
       strings:
-      - CG03
+      - CG02
       - Event
       - 
       - 
@@ -634,13 +682,28 @@ MonoBehaviour:
       - 
       - 
       - 
-      - CG03
+      - CG02
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 19
       debugIndex: 19
       strings:
+      - CG03
+      - Event
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - CG03
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 20
+      debugIndex: 20
+      strings:
       - CG04
       - Event
       - 
@@ -653,8 +716,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 20
-      debugIndex: 20
+    - rowIndex: 21
+      debugIndex: 21
       strings:
       - CG05
       - Event
@@ -668,8 +731,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 21
-      debugIndex: 21
+    - rowIndex: 22
+      debugIndex: 22
       strings:
       - CG06
       - Event
@@ -685,7 +748,7 @@ MonoBehaviour:
       debugInfo: 
     name: Assets/Una/Scenarios/Una.xls:Texture
     type: 1
-    textLength: 463
+    textLength: 486
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 4ba9a2508c0c4bf4dbb2bdff062eb230, type: 3}
   - rows:
@@ -1012,7 +1075,7 @@ MonoBehaviour:
       - BGM8
       - BGM8
       - Bgm
-      - "BGM_5_\u665A\u4E0A\u7528.mp3"
+      - "BGM_8_\u885D\u7A81\u7528.mp3"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -1022,13 +1085,33 @@ MonoBehaviour:
       - BGM9
       - BGM9
       - Bgm
-      - "BGM_5_\u885D\u7A81\u7528.mp3"
+      - BGM_9_guitar.mp3
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 10
+      debugIndex: 10
+      strings:
+      - BGM10
+      - BGM10
+      - Bgm
+      - BGM_10_guitar.mp3
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 11
+      debugIndex: 11
+      strings:
+      - BGM11
+      - BGM11
+      - Bgm
+      - BGM_11_guitar.mp3
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     name: Assets/Una/Scenarios/Una.xls:Sound
     type: 1
-    textLength: 253
+    textLength: 316
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 4ba9a2508c0c4bf4dbb2bdff062eb230, type: 3}
   - rows:
